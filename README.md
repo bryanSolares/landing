@@ -1,107 +1,89 @@
-# Bryan Solares — Senior Backend Engineer
+# Bryan Solares
 
-Portfolio profesional de Bryan Solares, Senior Backend Engineer especializado en plataformas de pagos, arquitecturas distribuidas y soluciones AWS de misión crítica.
+### Senior Backend Engineer · AWS Solutions Architect · Payments & Fintech
 
-La experiencia visual parte de una idea sencilla: **calma bajo carga**. En lugar de presentar el backend como una colección de tecnologías, la landing muestra cómo se toman decisiones cuando existen concurrencia, regulación, dependencias externas y fallos inevitables.
+[![Portfolio](https://img.shields.io/badge/Portfolio-bryan--solares.com-D65331?style=flat-square)](https://bryan-solares-portfolio.solares-josue.workers.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-bryan--solares-17362F?style=flat-square)](https://www.linkedin.com/in/bryan-solares)
+[![GitHub](https://img.shields.io/badge/GitHub-bryanSolares-17362F?style=flat-square)](https://github.com/bryanSolares)
+[![Email](https://img.shields.io/badge/Email-solares.josue%40outlook.com-C8D986?style=flat-square)](mailto:bryanSolares@users.noreply.github.com)
 
-## Enfoque del producto
+![Bryan Solares - Calma bajo carga](./public/og.png)
 
-- Comunicar seniority mediante resultados, criterio técnico y ownership.
-- Explicar sistemas complejos con una narrativa clara y verificable.
-- Dar protagonismo a pagos, resiliencia, observabilidad y arquitectura cloud.
-- Facilitar la actualización de experiencia, proyectos, certificaciones y CV.
-- Mantener una entrega estática, rápida y compatible con GitHub Pages.
+## Sobre mí
 
-## Identidad visual
+Soy Senior Backend Engineer con más de 5 años de experiencia diseñando sistemas distribuidos de alta disponibilidad. Actualmente trabajo en plataformas de procesamiento de pagos y transacciones financieras de misión crítica.
 
-El sistema visual evita la estética genérica de dashboard tecnológico:
+Me especializo en arquitecturas escalables sobre AWS, APIs de baja latencia, observabilidad y tolerancia a fallos. He liderado integraciones de pagos end-to-end, certificaciones con procesadores L2/L3 e implementaciones sujetas a PCI-DSS e ISO 8583.
 
-- **Saira Condensed** para una voz editorial directa y estructural.
-- **Alegreya Sans** para lectura humana y cercana.
-- **Azeret Mono** reservada para trazas, estados y detalles operativos.
-- Una paleta de papel maíz, verde profundo, naranja cochinilla y chartreuse.
-- Animaciones que representan el ciclo de autorización de un pago: recibir, validar, autorizar, confirmar y observar.
-- Temas oscuro y claro coordinados con la preferencia del sistema y con selección manual persistente.
+Mi forma de trabajar se resume en una idea: **calma bajo carga**. Busco que cada decisión técnica produzca sistemas más confiables, costos sostenibles y mejores tiempos de entrega.
 
-Las tipografías se distribuyen con el proyecto; la página no depende de Google Fonts ni de una conexión externa para conservar su identidad.
+## Impacto destacado
 
-El tema sigue `prefers-color-scheme` de forma predeterminada, usando oscuro como fallback. El control del encabezado permite alternar entre sistema, oscuro y claro; una selección manual se conserva en el navegador.
+- Lideré la implementación end-to-end de pagos contactless **Tap-to-Phone**, desde la arquitectura hasta producción, con tokenización y manejo seguro de claves criptográficas.
+- Reduje en **80 %** los costos operativos de servicios internos mediante una nueva integración y servicios AWS orientados a continuidad.
+- Diseñé y publiqué una **API pública de Payment Links** para integraciones externas seguras y escalables.
+- Impulsé una arquitectura distribuida que redujo latencia y eliminó dependencias síncronas críticas.
+- Dirigí automatizaciones con impacto regional en Centroamérica, coordinando proveedores, clientes y entidades reguladoras.
 
-## Stack
+## Especialidades
 
-- React 19
-- TypeScript
-- Vite
-- CSS responsive sin librerías de componentes
-- ESLint y validación de tipos
-- GitHub Actions y GitHub Pages
+| Área | Tecnologías y prácticas |
+| --- | --- |
+| **Backend** | Node.js, TypeScript, JavaScript, APIs REST, microservicios |
+| **Arquitectura** | Clean Architecture, SOLID, patrones de diseño, sistemas distribuidos |
+| **Cloud & DevOps** | AWS, Well-Architected Framework, Serverless, Docker, Kubernetes, CI/CD |
+| **Pagos & Fintech** | ISO 8583, PCI-DSS, Tap-to-Phone, tokenización, L2/L3, antifraude |
+| **Confiabilidad** | Idempotencia, resiliencia, testing, logging, métricas, tracing distribuido |
+| **Datos** | PostgreSQL, MySQL, SQL Server |
 
-## Estructura relevante
+## Experiencia
 
-```text
-src/
-├── content.ts       # Perfil, impacto, habilidades, proyectos y experiencia
-├── main.tsx         # Estructura semántica y narrativa de la landing
-└── styles.css       # Sistema visual, responsive y animaciones
+### Senior Backend Engineer · Paggo
 
-public/
-├── Bryan-Solares-CV.pdf
-└── og.png           # Vista previa para redes sociales
+**Noviembre 2024 - presente · Guatemala**
 
-.github/workflows/
-└── deploy-pages.yml # Build y publicación automática
-```
+Diseño y evolución de APIs para transacciones financieras con alta concurrencia y disponibilidad. Liderazgo técnico en integraciones con POS, adquirentes, redes de tarjetas y procesadores de pago, incorporando resiliencia, trazabilidad y observabilidad desde la arquitectura.
 
-## Actualizar el contenido
+### Analista de Proyectos y Arquitecto AWS · Claro Centroamérica
 
-La información profesional está centralizada en `src/content.ts`. Desde ahí se actualizan:
+**Abril 2022 - noviembre 2024 · Centroamérica**
 
-- datos de contacto y enlaces;
-- métricas de impacto;
-- áreas de especialidad;
-- proyectos y sistemas destacados;
-- experiencia profesional;
-- certificaciones.
+Diseño de soluciones AWS y dirección de proyectos tecnológicos regionales. Coordinación de proveedores, equipos internos y entidades reguladoras en iniciativas de automatización, prevención de lavado de dinero y procesos contables.
 
-Los mensajes principales y la composición de las secciones viven en `src/main.tsx`.
+### Analista / Desarrollador · Compumundo S.A.
 
-Para actualizar el CV, reemplaza `public/Bryan-Solares-CV.pdf` conservando el mismo nombre. El enlace de descarga seguirá funcionando sin cambios adicionales.
+**Agosto 2018 - abril 2022 · Guatemala**
 
-## Desarrollo local
+Modernización de backends con Node.js, Express y TypeScript, aplicando Clean Architecture, SOLID y testing. Integración de soluciones con CRM y acompañamiento directo al cliente durante el ciclo completo del producto.
 
-Requiere Node.js 24 o una versión compatible con las dependencias declaradas.
+## Certificaciones y formación
 
-```bash
-npm ci
-npm run dev
-```
+- **AWS Certified Developer - Associate** · 2024
+- **AWS Certified Solutions Architect - Associate** · 2023
+- **Certified Kubernetes Administrator (CKA)** · En progreso
+- **Certified Kubernetes Application Developer (CKAD)** · En progreso
+- **Cisco CCNA** · INTECAP Guatemala, 2019
+- **Ingeniería en Sistemas** · Universidad Mariano Gálvez, en curso
 
-La validación completa ejecuta lint, TypeScript y el build de producción:
-
-```bash
-npm test
-```
-
-## Despliegue
-
-El workflow `deploy-pages.yml` construye el sitio y publica `dist/` cuando se envían cambios a `main`. También puede ejecutarse manualmente desde GitHub Actions.
-
-Para activar la publicación por primera vez:
-
-1. Abre **Settings → Pages** en el repositorio.
-2. En **Build and deployment**, selecciona **GitHub Actions**.
-3. Ejecuta el workflow o envía un cambio a `main`.
-
-Vite utiliza rutas relativas, por lo que el build funciona tanto en un dominio de usuario como en una ruta de proyecto de GitHub Pages.
-
-### Dominio personalizado
-
-Para publicar en `bryan-solares-portfolio.solares-josue.workers.dev`, configura el dominio desde **Settings → Pages → Custom domain** y aplica los registros DNS indicados por GitHub.
-
-## Principio de mantenimiento
-
-Cada cambio debe reforzar una de estas tres ideas:
+## Principios de ingeniería
 
 1. Confiabilidad antes que espectáculo.
 2. Claridad antes que complejidad accidental.
 3. Resultados demostrados antes que adjetivos.
+4. Observabilidad y resiliencia como parte del diseño, no como tareas posteriores.
+5. Arquitectura alineada con impacto de negocio.
+
+## Idiomas
+
+- Español · Nativo
+- Inglés · Técnico y lectura
+
+## Contacto
+
+Estoy disponible para conversar sobre sistemas de pagos, plataformas cloud y oportunidades senior.
+
+- [bryan-solares-portfolio.solares-josue.workers.dev](https://bryan-solares-portfolio.solares-josue.workers.dev)
+- [linkedin.com/in/bryan-solares](https://www.linkedin.com/in/bryan-solares)
+- [github.com/bryanSolares](https://github.com/bryanSolares)
+- [bryanSolares@users.noreply.github.com](mailto:bryanSolares@users.noreply.github.com)
+- [Descargar CV](./public/Bryan-Solares-CV.pdf)
