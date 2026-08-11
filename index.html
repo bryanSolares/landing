@@ -1,20 +1,15 @@
 <!doctype html>
 <html lang="es">
   <head>
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; base-uri 'none'; object-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; frame-src 'none'; media-src 'none'; form-action 'none'; upgrade-insecure-requests"
+    />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="referrer" content="no-referrer" />
     <meta name="theme-color" content="#0d2b26" />
-    <script>
-      try {
-        const savedTheme = localStorage.getItem("theme");
-        if (savedTheme === "dark" || savedTheme === "light") {
-          document.documentElement.dataset.theme = savedTheme;
-          document.documentElement.style.colorScheme = savedTheme;
-        }
-      } catch {
-        // The CSS system preference remains the source of truth.
-      }
-    </script>
+    <script type="module" src="/src/theme-init.ts"></script>
     <meta
       name="description"
       content="Bryan Solares, Senior Backend Engineer. Calma bajo carga para sistemas de pagos, arquitecturas distribuidas y AWS."

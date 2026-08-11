@@ -5,7 +5,6 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-bryan--solares.com-D65331?style=flat-square)](https://bryan-solares-portfolio.solares-josue.workers.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-bryan--solares-17362F?style=flat-square)](https://www.linkedin.com/in/bryan-solares)
 [![GitHub](https://img.shields.io/badge/GitHub-bryanSolares-17362F?style=flat-square)](https://github.com/bryanSolares)
-[![Email](https://img.shields.io/badge/Email-solares.josue%40outlook.com-C8D986?style=flat-square)](mailto:bryanSolares@users.noreply.github.com)
 
 ![Bryan Solares - Calma bajo carga](./public/og.png)
 
@@ -85,5 +84,4 @@ Estoy disponible para conversar sobre sistemas de pagos, plataformas cloud y opo
 - [bryan-solares-portfolio.solares-josue.workers.dev](https://bryan-solares-portfolio.solares-josue.workers.dev)
 - [linkedin.com/in/bryan-solares](https://www.linkedin.com/in/bryan-solares)
 - [github.com/bryanSolares](https://github.com/bryanSolares)
-- [bryanSolares@users.noreply.github.com](mailto:bryanSolares@users.noreply.github.com)
 - [Descargar CV](./public/Bryan-Solares-CV.pdf)

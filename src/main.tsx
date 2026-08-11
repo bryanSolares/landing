@@ -31,13 +31,6 @@ const themeLabels: Record<ThemePreference, string> = {
   light: "Claro",
 };
 
-function resolveTheme(preference: ThemePreference) {
-  if (preference !== "system") return preference;
-  return window.matchMedia("(prefers-color-scheme: light)").matches
-    ? "light"
-    : "dark";
-}
-
 function applyTheme(preference: ThemePreference) {
   const root = document.documentElement;
   if (preference === "system") {
@@ -46,8 +39,12 @@ function applyTheme(preference: ThemePreference) {
     root.dataset.theme = preference;
   }
 
-  const resolvedTheme = resolveTheme(preference);
-  root.style.colorScheme = resolvedTheme;
+  const resolvedTheme =
+    preference === "system"
+      ? window.matchMedia("(prefers-color-scheme: light)").matches
+        ? "light"
+        : "dark"
+      : preference;
   document
     .querySelector('meta[name="theme-color"]')
     ?.setAttribute("content", resolvedTheme === "dark" ? "#0d2b26" : "#ebe4d5");
@@ -140,7 +137,12 @@ function App() {
         </nav>
         <div className="header-actions">
           <ThemeControl />
-          <a className="header-cta" href={`mailto:${profile.email}`}>
+          <a
+            className="header-cta"
+            href={profile.linkedin}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             Hablemos <Arrow />
           </a>
         </div>
@@ -160,7 +162,13 @@ function App() {
               <a className="button button-primary" href="#proyectos">
                 Ver trabajo destacado <span aria-hidden="true">↓</span>
               </a>
-              <a className="button button-secondary" href={profile.resume} download>
+              <a
+                className="button button-secondary"
+                href={profile.resume}
+                download="Bryan-Solares-CV.pdf"
+                type="application/pdf"
+                aria-label="Descargar CV de Bryan Solares en PDF"
+              >
                 Descargar CV <span aria-hidden="true">↘</span>
               </a>
             </div>
@@ -242,7 +250,7 @@ function App() {
             ))}
           </div>
 
-          <a className="github-panel" href={profile.github} target="_blank" rel="noreferrer">
+          <a className="github-panel" href={profile.github} target="_blank" rel="noopener noreferrer">
             <div>
               <span className="github-label">SIDE PROJECTS / OPEN SOURCE</span>
               <h3>El resto se construye en público.</h3>
@@ -294,8 +302,12 @@ function App() {
           </div>
           <div className="contact-action">
             <p>Disponible para conversar sobre sistemas de pagos, plataformas cloud y oportunidades senior.</p>
-            <a href={`mailto:${profile.email}`}>
-              {profile.email} <Arrow />
+            <a
+              href={profile.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Conectar en LinkedIn <Arrow />
             </a>
             <span>GUATEMALA · UTC−6 · RESPUESTA HUMANA</span>
           </div>
@@ -308,9 +320,16 @@ function App() {
           <span>BRYAN SOLARES<br />SENIOR BACKEND ENGINEER</span>
         </div>
         <div className="footer-links">
-          <a href={profile.github} target="_blank" rel="noreferrer">GitHub <Arrow /></a>
-          <a href={profile.linkedin} target="_blank" rel="noreferrer">LinkedIn <Arrow /></a>
-          <a href={profile.resume} download>CV <span aria-hidden="true">↓</span></a>
+          <a href={profile.github} target="_blank" rel="noopener noreferrer">GitHub <Arrow /></a>
+          <a href={profile.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn <Arrow /></a>
+          <a
+            href={profile.resume}
+            download="Bryan-Solares-CV.pdf"
+            type="application/pdf"
+            aria-label="Descargar CV de Bryan Solares en PDF"
+          >
+            CV <span aria-hidden="true">↓</span>
+          </a>
         </div>
         <p>Calma bajo carga.<br />Claridad bajo presión.</p>
       </footer>
