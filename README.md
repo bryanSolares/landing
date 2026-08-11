@@ -12,7 +12,7 @@
 
 Soy Senior Backend Engineer con más de 5 años de experiencia diseñando sistemas distribuidos de alta disponibilidad. Actualmente trabajo en plataformas de procesamiento de pagos y transacciones financieras de misión crítica.
 
-Me especializo en arquitecturas escalables sobre AWS, APIs de baja latencia, observabilidad y tolerancia a fallos. He liderado integraciones de pagos end-to-end, certificaciones con procesadores L2/L3 e implementaciones sujetas a PCI-DSS e ISO 8583.
+Me especializo en arquitecturas escalables sobre AWS, APIs de baja latencia, observabilidad y tolerancia a fallos. He liderado integraciones de pagos end-to-end, certificaciones con procesadores L2/L3 e implementaciones sujetas a PCI-DSS, ISO 8583 y EMV 3DS.
 
 Mi forma de trabajar se resume en una idea: **calma bajo carga**. Busco que cada decisión técnica produzca sistemas más confiables, costos sostenibles y mejores tiempos de entrega.
 
@@ -21,6 +21,7 @@ Mi forma de trabajar se resume en una idea: **calma bajo carga**. Busco que cada
 - Lideré la implementación end-to-end de pagos contactless **Tap-to-Phone**, desde la arquitectura hasta producción, con tokenización y manejo seguro de claves criptográficas.
 - Reduje en **80 %** los costos operativos de servicios internos mediante una nueva integración y servicios AWS orientados a continuidad.
 - Diseñé y publiqué una **API pública de Payment Links** para integraciones externas seguras y escalables.
+- Llevé a producción integraciones de cobro con **CyberSource y Neonet**, incorporando autenticación **3-D Secure**, tokenización, webhooks y conciliación transaccional.
 - Impulsé una arquitectura distribuida que redujo latencia y eliminó dependencias síncronas críticas.
 - Dirigí automatizaciones con impacto regional en Centroamérica, coordinando proveedores, clientes y entidades reguladoras.
 
@@ -31,7 +32,7 @@ Mi forma de trabajar se resume en una idea: **calma bajo carga**. Busco que cada
 | **Backend** | Node.js, TypeScript, JavaScript, APIs REST, microservicios |
 | **Arquitectura** | Clean Architecture, SOLID, patrones de diseño, sistemas distribuidos |
 | **Cloud & DevOps** | AWS, Well-Architected Framework, Serverless, Docker, Kubernetes, CI/CD |
-| **Pagos & Fintech** | ISO 8583, PCI-DSS, Tap-to-Phone, tokenización, L2/L3, antifraude |
+| **Pagos & Fintech** | ISO 8583, PCI-DSS, EMV 3DS, CyberSource, Neonet, Tap-to-Phone, tokenización, L2/L3, antifraude, conciliación |
 | **Confiabilidad** | Idempotencia, resiliencia, testing, logging, métricas, tracing distribuido |
 | **Datos** | PostgreSQL, MySQL, SQL Server |
 
@@ -42,6 +43,12 @@ Mi forma de trabajar se resume en una idea: **calma bajo carga**. Busco que cada
 **Noviembre 2024 - presente · Guatemala**
 
 Diseño y evolución de APIs para transacciones financieras con alta concurrencia y disponibilidad. Liderazgo técnico en integraciones con POS, adquirentes, redes de tarjetas y procesadores de pago, incorporando resiliencia, trazabilidad y observabilidad desde la arquitectura.
+
+### Backend Engineer · Integraciones de Pagos
+
+**Enero 2026 - presente · Remoto**
+
+Consultoría independiente para comercios y plataformas de e-commerce. Diseño e implementación de integraciones de cobro con CyberSource y Neonet, cubriendo autorización, captura, anulación, reverso, autenticación 3-D Secure, tokenización, idempotencia, webhooks y conciliación.
 
 ### Analista de Proyectos y Arquitecto AWS · Claro Centroamérica
 

@@ -4,6 +4,9 @@ import process from "node:process";
 const publicSources = ["README.md", "index.html", "src/content.ts", "src/main.tsx"];
 const forbiddenPublicValues = [
   /solares\.josue@outlook\.com/i,
+  /bsolares@tazkyo\.com/i,
+  /bryan-solares\.com/i,
+  /\+502[\s-]?\d{4}[\s-]?\d{4}/,
   /(?:api[_-]?key|secret|password)\s*[:=]\s*["'][^"']+/i,
   /-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----/,
 ];
@@ -13,6 +16,8 @@ const unsafePdfFeatures = [
   "/OpenAction",
   "/Launch",
   "/EmbeddedFile",
+  "/FileAttachment",
+  "/AcroForm",
 ];
 
 const requiredSecurityHeaders = [

@@ -27,8 +27,8 @@ export const expertise = [
     id: "02",
     title: "Pagos & Fintech",
     description:
-      "Flujos financieros end-to-end con consistencia, idempotencia, trazabilidad y seguridad como propiedades del sistema.",
-    tags: ["ISO 8583", "PCI-DSS", "Tap-to-Phone", "Tokenización", "Antifraude"],
+      "Flujos de cobro y autenticación end-to-end con consistencia, idempotencia, conciliación y seguridad como propiedades del sistema.",
+    tags: ["ISO 8583", "PCI-DSS", "3-D Secure", "CyberSource", "Neonet"],
   },
   {
     id: "03",
@@ -64,6 +64,14 @@ export const projects = [
     tags: ["REST API", "Security", "Idempotency", "Observability"],
   },
   {
+    eyebrow: "CHECKOUT · PAYMENT GATEWAYS",
+    title: "Cobros con 3-D Secure",
+    summary:
+      "Integraciones de cobro con CyberSource y Neonet, cubriendo el ciclo transaccional, autenticación EMV 3DS, tokenización, webhooks y conciliación.",
+    result: "Flujos certificados y operando en producción",
+    tags: ["CyberSource", "Neonet", "EMV 3DS", "Tokenization"],
+  },
+  {
     eyebrow: "CLOUD · EFFICIENCY",
     title: "Optimización operativa",
     summary:
@@ -80,6 +88,13 @@ export const experience = [
     company: "Paggo · Fintech de pagos",
     description:
       "Ownership técnico de APIs y flujos de transacciones financieras de baja latencia, desde certificaciones con procesadores hasta observabilidad y resiliencia en producción.",
+  },
+  {
+    period: "ENE 2026 — HOY",
+    role: "Backend Engineer · Integraciones de Pagos",
+    company: "Consultoría · Proyectos independientes",
+    description:
+      "Diseño e implementación de cobros con CyberSource y Neonet: autorización, captura, anulación, reverso, 3-D Secure, tokenización, idempotencia, webhooks y conciliación transaccional.",
   },
   {
     period: "2022 — 2024",
