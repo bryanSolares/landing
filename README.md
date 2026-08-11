@@ -21,8 +21,11 @@ El sistema visual evita la estética genérica de dashboard tecnológico:
 - **Azeret Mono** reservada para trazas, estados y detalles operativos.
 - Una paleta de papel maíz, verde profundo, naranja cochinilla y chartreuse.
 - Animaciones que representan el ciclo de autorización de un pago: recibir, validar, autorizar, confirmar y observar.
+- Temas oscuro y claro coordinados con la preferencia del sistema y con selección manual persistente.
 
 Las tipografías se distribuyen con el proyecto; la página no depende de Google Fonts ni de una conexión externa para conservar su identidad.
+
+El tema sigue `prefers-color-scheme` de forma predeterminada, usando oscuro como fallback. El control del encabezado permite alternar entre sistema, oscuro y claro; una selección manual se conserva en el navegador.
 
 ## Stack
 

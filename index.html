@@ -3,7 +3,18 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#17362f" />
+    <meta name="theme-color" content="#0d2b26" />
+    <script>
+      try {
+        const savedTheme = localStorage.getItem("theme");
+        if (savedTheme === "dark" || savedTheme === "light") {
+          document.documentElement.dataset.theme = savedTheme;
+          document.documentElement.style.colorScheme = savedTheme;
+        }
+      } catch {
+        // The CSS system preference remains the source of truth.
+      }
+    </script>
     <meta
       name="description"
       content="Bryan Solares, Senior Backend Engineer. Calma bajo carga para sistemas de pagos, arquitecturas distribuidas y AWS."
