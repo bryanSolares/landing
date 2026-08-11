@@ -59,8 +59,7 @@ Modernización de backends con Node.js, Express y TypeScript, aplicando Clean Ar
 
 - **AWS Certified Developer - Associate** · 2024
 - **AWS Certified Solutions Architect - Associate** · 2023
-- **Certified Kubernetes Administrator (CKA)** · En progreso
-- **Certified Kubernetes Application Developer (CKAD)** · En progreso
+- **AWS Certified Solutions Architect - Professional** · En proceso · 2026
 - **Cisco CCNA** · INTECAP Guatemala, 2019
 - **Ingeniería en Sistemas** · Universidad Mariano Gálvez, en curso
 

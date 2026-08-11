@@ -100,6 +100,5 @@ export const experience = [
 export const certifications = [
   { year: "2024", name: "AWS Certified Developer — Associate" },
   { year: "2023", name: "AWS Certified Solutions Architect — Associate" },
-  { year: "EN CURSO", name: "Certified Kubernetes Administrator · CKA" },
-  { year: "EN CURSO", name: "Certified Kubernetes Application Developer · CKAD" },
+  { year: "2026 · EN PROCESO", name: "AWS Certified Solutions Architect — Professional" },
 ];
