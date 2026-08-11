@@ -4,7 +4,7 @@ export const profile = {
   location: "Guatemala · UTC−6",
   github: "https://github.com/bryanSolares",
   linkedin: "https://www.linkedin.com/in/bryan-solares",
-  website: "https://bryan-solares.com",
+  website: "https://bryan-solares-portfolio.solares-josue.workers.dev",
   resume: "./Bryan-Solares-CV.pdf",
 };
 
