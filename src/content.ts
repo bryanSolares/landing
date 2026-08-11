@@ -2,7 +2,6 @@ export const profile = {
   name: "Bryan Solares",
   role: "Senior Backend Engineer",
   location: "Guatemala · UTC−6",
-  email: "solares.josue@outlook.com",
   github: "https://github.com/bryanSolares",
   linkedin: "https://www.linkedin.com/in/bryan-solares",
   website: "https://bryan-solares.com",

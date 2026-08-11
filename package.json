@@ -8,7 +8,8 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview --host 127.0.0.1",
     "lint": "eslint .",
-    "test": "npm run lint && npm run build"
+    "security:check": "node scripts/security-check.mjs",
+    "test": "npm run lint && npm run security:check && npm run build"
   },
   "dependencies": {
     "@fontsource/alegreya-sans": "^5.3.0",
@@ -29,6 +30,6 @@
     "globals": "16.4.0",
     "typescript": "5.9.3",
     "typescript-eslint": "8.59.3",
-    "vite": "8.0.13"
+    "vite": "^8.2.1"
   }
 }
