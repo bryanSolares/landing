@@ -15,6 +15,15 @@ const unsafePdfFeatures = [
   "/EmbeddedFile",
 ];
 
+const requiredSecurityHeaders = [
+  "Content-Security-Policy:",
+  "Cross-Origin-Opener-Policy: same-origin",
+  "Permissions-Policy:",
+  "Referrer-Policy: no-referrer",
+  "X-Content-Type-Options: nosniff",
+  "X-Frame-Options: DENY",
+];
+
 const failures = [];
 
 for (const file of publicSources) {
@@ -29,6 +38,14 @@ const pdfText = pdf.toString("latin1");
 if (!pdfText.startsWith("%PDF-")) failures.push("CV: invalid PDF signature");
 for (const feature of unsafePdfFeatures) {
   if (pdfText.includes(feature)) failures.push(`CV: contains ${feature}`);
+}
+
+const headers = await readFile("public/_headers", "utf8");
+for (const header of requiredSecurityHeaders) {
+  if (!headers.includes(header)) failures.push(`_headers: missing ${header}`);
+}
+if (!headers.includes('Content-Disposition: attachment; filename="Bryan-Solares-CV.pdf"')) {
+  failures.push("_headers: CV must be served as a named attachment");
 }
 
 if (failures.length > 0) {
