@@ -1,4 +1,4 @@
-import { StrictMode } from "react";
+import { StrictMode, useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
 import {
   certifications,
@@ -23,6 +23,104 @@ function Arrow() {
   return <span aria-hidden="true">↗</span>;
 }
 
+type ThemePreference = "system" | "dark" | "light";
+
+const themeLabels: Record<ThemePreference, string> = {
+  system: "Sistema",
+  dark: "Oscuro",
+  light: "Claro",
+};
+
+function resolveTheme(preference: ThemePreference) {
+  if (preference !== "system") return preference;
+  return window.matchMedia("(prefers-color-scheme: light)").matches
+    ? "light"
+    : "dark";
+}
+
+function applyTheme(preference: ThemePreference) {
+  const root = document.documentElement;
+  if (preference === "system") {
+    root.removeAttribute("data-theme");
+  } else {
+    root.dataset.theme = preference;
+  }
+
+  const resolvedTheme = resolveTheme(preference);
+  root.style.colorScheme = resolvedTheme;
+  document
+    .querySelector('meta[name="theme-color"]')
+    ?.setAttribute("content", resolvedTheme === "dark" ? "#0d2b26" : "#ebe4d5");
+}
+
+function readThemePreference(): ThemePreference {
+  try {
+    const savedPreference = window.localStorage.getItem("theme");
+    return savedPreference === "dark" || savedPreference === "light"
+      ? savedPreference
+      : "system";
+  } catch {
+    return "system";
+  }
+}
+
+function saveThemePreference(preference: ThemePreference) {
+  try {
+    if (preference === "system") {
+      window.localStorage.removeItem("theme");
+    } else {
+      window.localStorage.setItem("theme", preference);
+    }
+  } catch {
+    // The selected theme still applies for the current page session.
+  }
+}
+
+function ThemeControl() {
+  const [preference, setPreference] =
+    useState<ThemePreference>(readThemePreference);
+
+  useEffect(() => {
+    applyTheme(preference);
+
+    const media = window.matchMedia("(prefers-color-scheme: light)");
+    const followSystem = () => {
+      if (preference === "system") {
+        applyTheme("system");
+      }
+    };
+
+    media.addEventListener("change", followSystem);
+    return () => media.removeEventListener("change", followSystem);
+  }, [preference]);
+
+  const cycleTheme = () => {
+    const nextPreference: ThemePreference =
+      preference === "system"
+        ? "dark"
+        : preference === "dark"
+          ? "light"
+          : "system";
+
+    setPreference(nextPreference);
+    applyTheme(nextPreference);
+    saveThemePreference(nextPreference);
+  };
+
+  return (
+    <button
+      className="theme-control"
+      type="button"
+      onClick={cycleTheme}
+      aria-label={`Tema actual: ${themeLabels[preference]}. Cambiar tema`}
+      title="Alternar entre tema del sistema, oscuro y claro"
+    >
+      <span className="theme-indicator" aria-hidden="true" />
+      <span>{themeLabels[preference]}</span>
+    </button>
+  );
+}
+
 function App() {
   return (
     <>
@@ -40,9 +138,12 @@ function App() {
           <a href="#proyectos">Proyectos</a>
           <a href="#experiencia">Experiencia</a>
         </nav>
-        <a className="header-cta" href={`mailto:${profile.email}`}>
-          Hablemos <Arrow />
-        </a>
+        <div className="header-actions">
+          <ThemeControl />
+          <a className="header-cta" href={`mailto:${profile.email}`}>
+            Hablemos <Arrow />
+          </a>
+        </div>
       </header>
 
       <main id="contenido">
