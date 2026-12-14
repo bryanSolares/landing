@@ -1,4 +1,5 @@
 import type { Dictionary } from "../i18n/types";
+import { TraceWaterfall } from "./TraceWaterfall";
 
 export function Hero({ t }: { t: Dictionary }) {
   const [name, role] = t.hero.eyebrow.split(" · ");
@@ -28,7 +29,9 @@ export function Hero({ t }: { t: Dictionary }) {
           </a>
         </div>
       </div>
-      <div className="hero-trace" />
+      <div className="hero-trace">
+        <TraceWaterfall t={t} />
+      </div>
     </section>
   );
 }
