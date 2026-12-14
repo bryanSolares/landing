@@ -14,7 +14,7 @@ export function LocaleControl({
       className="locale-control"
       type="button"
       onClick={onToggle}
-      aria-label={t.language.switchTo}
+      aria-label={`${t.language.switchTo} (ES · EN)`}
       lang={t.locale === "es" ? "en" : "es"}
     >
       {OPTIONS.map((locale, i) => (

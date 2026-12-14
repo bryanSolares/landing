@@ -25,7 +25,7 @@ export const en: Dictionary = {
     dark: "Dark",
     light: "Light",
     current: (label) => `Current theme: ${label}. Change theme`,
-    hint: "Switch between system, dark and light theme",
+    hint: "Cycle between system, dark and light themes",
   },
   language: { short: "EN", switchTo: "Cambiar a español" },
   hero: {
@@ -46,7 +46,7 @@ export const en: Dictionary = {
   },
   impactAria: "Professional impact and principles",
   impact: [
-    { value: "5+", label: "years building backend" },
+    { value: "5+", label: "years building backends" },
     { value: "80%", label: "cost reduction" },
     { value: "L2/L3", label: "payment certifications" },
     { value: "24/7", label: "mission-critical systems" },
@@ -64,13 +64,19 @@ export const en: Dictionary = {
         title: "Backend & Architecture",
         description:
           "High-concurrency APIs, microservices and distributed systems designed to evolve without sacrificing reliability.",
-        tags: ["Node.js", "TypeScript", "REST APIs", "Clean Architecture", "SOLID"],
+        tags: [
+          "Node.js",
+          "TypeScript",
+          "REST APIs",
+          "Clean Architecture",
+          "SOLID",
+        ],
       },
       {
         id: "02",
         title: "Payments & Fintech",
         description:
-          "End-to-end charge and authentication flows where consistency, idempotency, reconciliation and security are properties of the system.",
+          "End-to-end payment and authentication flows where consistency, idempotency, reconciliation and security are properties of the system.",
         tags: ["ISO 8583", "PCI-DSS", "3-D Secure", "CyberSource", "Neonet"],
       },
       {
@@ -84,7 +90,7 @@ export const en: Dictionary = {
         id: "04",
         title: "Reliability",
         description:
-          "Observability and resilience built in from the design, to understand, protect and recover systems in production.",
+          "Observability and resilience designed in from the start, to understand, protect and recover systems in production.",
         tags: ["Tracing", "Metrics", "Circuit breakers", "Retries", "Testing"],
       },
     ],
@@ -110,15 +116,15 @@ export const en: Dictionary = {
         eyebrow: "PUBLIC API · PRODUCT",
         title: "Payment Links API",
         summary:
-          "I designed and published a payments API that lets customers integrate in a secure, scalable and easy-to-adopt way.",
+          "I designed and published a payments API that gives external customers a secure, scalable integration that is easy to adopt.",
         result: "New integration channel for external customers",
         tags: ["REST API", "Security", "Idempotency", "Observability"],
       },
       {
         eyebrow: "CHECKOUT · PAYMENT GATEWAYS",
-        title: "Charges with 3-D Secure",
+        title: "Card payments with 3-D Secure",
         summary:
-          "Charge integrations with CyberSource and Neonet covering the full transaction cycle, EMV 3DS authentication, tokenization, webhooks and reconciliation.",
+          "Payment integrations with CyberSource and Neonet covering the full transaction lifecycle, EMV 3DS authentication, tokenization, webhooks and reconciliation.",
         result: "Certified flows running in production",
         tags: ["CyberSource", "Neonet", "EMV 3DS", "Tokenization"],
       },
@@ -126,7 +132,7 @@ export const en: Dictionary = {
         eyebrow: "CLOUD · EFFICIENCY",
         title: "Operational optimization",
         summary:
-          "I integrated an alternative provider and AWS services to keep continuity without adding needless complexity to the business.",
+          "I integrated an alternative provider and AWS services to maintain service continuity without adding unnecessary complexity for the business.",
         result: "80% lower costs on internal services",
         tags: ["AWS", "Architecture", "Resilience", "FinOps"],
       },
@@ -149,14 +155,14 @@ export const en: Dictionary = {
         role: "Senior Backend Engineer",
         company: "Paggo · Payments fintech",
         description:
-          "Technical ownership of low-latency financial transaction APIs and flows, from processor certifications to observability and resilience in production.",
+          "Own low-latency financial transaction APIs and flows end to end, from processor certifications to observability and resilience in production.",
       },
       {
         period: "JAN 2026 — NOW",
         role: "Backend Engineer · Payment Integrations",
         company: "Consulting · Independent projects",
         description:
-          "Design and implementation of charges with CyberSource and Neonet: authorization, capture, void, reversal, 3-D Secure, tokenization, idempotency, webhooks and transaction reconciliation.",
+          "Designed and implemented card payment flows with CyberSource and Neonet: authorization, capture, void, reversal, 3-D Secure, tokenization, idempotency, webhooks and transaction reconciliation.",
       },
       {
         period: "2022 — 2024",
@@ -170,7 +176,7 @@ export const en: Dictionary = {
         role: "Analyst / Developer",
         company: "Compumundo S.A.",
         description:
-          "Backend modernization with Node.js and TypeScript, CRM integrations and direct support for the client across the whole solution cycle.",
+          "Modernized backends with Node.js and TypeScript, built CRM integrations and worked directly with clients across the full solution lifecycle.",
       },
     ],
   },
@@ -193,7 +199,7 @@ export const en: Dictionary = {
   contact: {
     index: "05 / CONTACT",
     title: "Hard systems deserve clear conversations.",
-    body: "Open to talk about payment systems, cloud platforms and senior opportunities.",
+    body: "Open to conversations about payment systems, cloud platforms and senior roles.",
     cta: "Connect on LinkedIn",
     footnote: "GUATEMALA · UTC−6 · HUMAN REPLY",
   },

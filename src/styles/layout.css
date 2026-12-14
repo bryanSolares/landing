@@ -305,6 +305,10 @@ h3 {
     display: none;
   }
 
+  .locale-control {
+    padding-inline: var(--space-2);
+  }
+
   .theme-control {
     width: 2.75rem;
     justify-content: center;
@@ -351,6 +355,12 @@ h3 {
   }
 }
 
+@media (max-width: 400px) {
+  .header-cta {
+    display: none;
+  }
+}
+
 @media print {
   .site-header,
   .hero-actions,
@@ -394,6 +404,7 @@ h3 {
 .locale-control:hover {
   background: var(--muted);
   border-color: var(--border-strong);
+  color: var(--foreground);
 }
 
 .locale-active {

@@ -26,7 +26,7 @@ export function SiteHeader({
           <LocaleControl t={t} onToggle={onToggleLocale} />
           <ThemeControl t={t} />
           <a
-            className="button button-secondary"
+            className="button button-secondary header-cta"
             href={profile.linkedin}
             target="_blank"
             rel="noopener noreferrer"
