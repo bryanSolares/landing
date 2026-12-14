@@ -8,70 +8,27 @@ import {
   profile,
   projects,
 } from "./content";
-import "@fontsource/saira-condensed/latin-400.css";
-import "@fontsource/saira-condensed/latin-500.css";
-import "@fontsource/saira-condensed/latin-600.css";
-import "@fontsource/saira-condensed/latin-700.css";
-import "@fontsource/alegreya-sans/latin-400.css";
-import "@fontsource/alegreya-sans/latin-500.css";
-import "@fontsource/alegreya-sans/latin-700.css";
-import "@fontsource/azeret-mono/latin-400.css";
-import "@fontsource/azeret-mono/latin-500.css";
+import "@fontsource-variable/inter/index.css";
+import "@fontsource-variable/geist-mono/index.css";
+import "./styles/tokens.css";
+import "./styles/base.css";
 import "./styles.css";
+import {
+  applyTheme,
+  readThemePreference,
+  saveThemePreference,
+  type ThemePreference,
+} from "./theme";
 
 function Arrow() {
   return <span aria-hidden="true">↗</span>;
 }
-
-type ThemePreference = "system" | "dark" | "light";
 
 const themeLabels: Record<ThemePreference, string> = {
   system: "Sistema",
   dark: "Oscuro",
   light: "Claro",
 };
-
-function applyTheme(preference: ThemePreference) {
-  const root = document.documentElement;
-  if (preference === "system") {
-    root.removeAttribute("data-theme");
-  } else {
-    root.dataset.theme = preference;
-  }
-
-  const resolvedTheme =
-    preference === "system"
-      ? window.matchMedia("(prefers-color-scheme: light)").matches
-        ? "light"
-        : "dark"
-      : preference;
-  document
-    .querySelector('meta[name="theme-color"]')
-    ?.setAttribute("content", resolvedTheme === "dark" ? "#0d2b26" : "#ebe4d5");
-}
-
-function readThemePreference(): ThemePreference {
-  try {
-    const savedPreference = window.localStorage.getItem("theme");
-    return savedPreference === "dark" || savedPreference === "light"
-      ? savedPreference
-      : "system";
-  } catch {
-    return "system";
-  }
-}
-
-function saveThemePreference(preference: ThemePreference) {
-  try {
-    if (preference === "system") {
-      window.localStorage.removeItem("theme");
-    } else {
-      window.localStorage.setItem("theme", preference);
-    }
-  } catch {
-    // The selected theme still applies for the current page session.
-  }
-}
 
 function ThemeControl() {
   const [preference, setPreference] =
