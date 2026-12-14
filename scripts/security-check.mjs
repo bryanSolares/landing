@@ -1,7 +1,10 @@
-import { readFile } from "node:fs/promises";
+import { readdir, readFile } from "node:fs/promises";
 import process from "node:process";
 
-const publicSources = ["README.md", "index.html", "src/content.ts", "src/main.tsx"];
+const sourceFiles = (await readdir("src", { recursive: true }))
+  .filter((file) => /\.(ts|tsx)$/.test(file))
+  .map((file) => `src/${file}`);
+const publicSources = ["README.md", "index.html", ...sourceFiles];
 const forbiddenPublicValues = [
   /solares\.josue@outlook\.com/i,
   /bsolares@tazkyo\.com/i,
