@@ -14,3 +14,7 @@
 /Bryan-Solares-CV.pdf
   Cache-Control: public, max-age=3600, must-revalidate
   Content-Disposition: attachment; filename="Bryan-Solares-CV.pdf"
+
+/Bryan-Solares-CV-en.pdf
+  Cache-Control: public, max-age=3600, must-revalidate
+  Content-Disposition: attachment; filename="Bryan-Solares-CV-en.pdf"

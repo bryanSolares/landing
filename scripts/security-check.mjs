@@ -41,11 +41,12 @@ for (const file of publicSources) {
   }
 }
 
-const pdf = await readFile("public/Bryan-Solares-CV.pdf");
-const pdfText = pdf.toString("latin1");
-if (!pdfText.startsWith("%PDF-")) failures.push("CV: invalid PDF signature");
-for (const feature of unsafePdfFeatures) {
-  if (pdfText.includes(feature)) failures.push(`CV: contains ${feature}`);
+for (const file of ["public/Bryan-Solares-CV.pdf", "public/Bryan-Solares-CV-en.pdf"]) {
+  const pdfText = (await readFile(file)).toString("latin1");
+  if (!pdfText.startsWith("%PDF-")) failures.push(`${file}: invalid PDF signature`);
+  for (const feature of unsafePdfFeatures) {
+    if (pdfText.includes(feature)) failures.push(`${file}: contains ${feature}`);
+  }
 }
 
 const headers = await readFile("public/_headers", "utf8");
@@ -54,6 +55,9 @@ for (const header of requiredSecurityHeaders) {
 }
 if (!headers.includes('Content-Disposition: attachment; filename="Bryan-Solares-CV.pdf"')) {
   failures.push("_headers: CV must be served as a named attachment");
+}
+if (!headers.includes('Content-Disposition: attachment; filename="Bryan-Solares-CV-en.pdf"')) {
+  failures.push("_headers: English CV must be served as a named attachment");
 }
 
 if (failures.length > 0) {
