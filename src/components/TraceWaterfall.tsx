@@ -82,7 +82,7 @@ export function TraceWaterfall({ t }: { t: Dictionary }) {
               "--l": `${left}%`,
               "--w": `${width}%`,
               "--delay": `${Math.round((span.start / trace.total) * WALL_MS)}ms`,
-              "--dur": `${Math.round((span.duration / trace.total) * WALL_MS)}ms`,
+              "--span-dur": `${Math.round((span.duration / trace.total) * WALL_MS)}ms`,
             } as CSSProperties;
             const isSlowest = span.id === slowest;
             return (
@@ -125,9 +125,11 @@ export function TraceWaterfall({ t }: { t: Dictionary }) {
         ) : (
           <p role="status" className="trace-status" />
         )}
-        <button type="button" className="button button-secondary trace-replay" onClick={replay}>
-          {t.trace.replay}
-        </button>
+        {reduced ? null : (
+          <button type="button" className="button button-secondary trace-replay" onClick={replay}>
+            {t.trace.replay}
+          </button>
+        )}
       </footer>
     </figure>
   );

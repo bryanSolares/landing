@@ -36,7 +36,7 @@ export const en: Dictionary = {
       "I design payment platforms and distributed architectures on AWS for the moment concurrency spikes, a dependency fails and the system still has to respond.",
     ctaWork: "See featured work",
     ctaCv: "Download CV",
-    ctaCvAria: "Download Bryan Solares's CV as PDF",
+    ctaCvAria: "Download CV of Bryan Solares (PDF)",
   },
   trace: {
     caption: "Trace of a payment authorization",

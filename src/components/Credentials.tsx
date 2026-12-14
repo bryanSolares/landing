@@ -11,7 +11,7 @@ export function Credentials({ t }: { t: Dictionary }) {
           return (
             <div className="row credential-row" key={cert.name}>
               <p className="label num">
-                {year}
+                {year}{" "}
                 {status ? <span className="chip">{status}</span> : null}
               </p>
               <strong>{cert.name}</strong>

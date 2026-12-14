@@ -150,7 +150,7 @@
 }
 
 .trace-bar.is-animated {
-  animation: trace-grow var(--dur) linear var(--delay) both;
+  animation: trace-grow var(--span-dur) linear var(--delay) both;
 }
 
 .trace-span[data-kind="db"] .trace-bar {
@@ -185,7 +185,7 @@
 }
 
 .trace-flag.is-animated {
-  animation: trace-flag-in 120ms linear calc(var(--delay) + var(--dur)) both;
+  animation: trace-flag-in 120ms linear calc(var(--delay) + var(--span-dur)) both;
 }
 
 .trace-ms {

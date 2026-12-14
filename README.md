@@ -90,4 +90,12 @@ Estoy disponible para conversar sobre sistemas de pagos, plataformas cloud y opo
 - [Portfolio online](https://bryan-solares-portfolio.solares-josue.workers.dev)
 - [linkedin.com/in/bryan-solares](https://www.linkedin.com/in/bryan-solares)
 - [github.com/bryanSolares](https://github.com/bryanSolares)
-- [Descargar CV](./public/Bryan-Solares-CV.pdf)
+- [Descargar CV (ES)](./public/Bryan-Solares-CV.pdf)
+- [Download CV (EN)](./public/Bryan-Solares-CV-en.pdf)
+
+## Desarrollo
+
+- Requiere Node ≥ 22.12 (ver `.nvmrc`; usar `fnm use` o `nvm use`).
+- Instalar dependencias con `npm ci` (o npm ≥ 11 si se agregan dependencias).
+- `npm run dev` para desarrollo local.
+- `npm test` para ejecutar las pruebas.
