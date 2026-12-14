@@ -177,14 +177,11 @@
 
 .trace-flag {
   position: absolute;
-  top: 50%;
+  bottom: calc(50% + 7px);
   left: var(--l);
-  width: var(--w);
-  transform: translateY(-50%);
-  padding-inline: var(--space-2);
-  color: var(--background);
+  color: var(--brand);
+  line-height: 1;
   white-space: nowrap;
-  overflow: visible;
 }
 
 .trace-flag.is-animated {
