@@ -1,7 +1,7 @@
 /* Hero trace waterfall */
 
 .trace {
-  --label-w: 11.5rem;
+  --label-w: 13.5rem;
   --ms-w: 3.75rem;
   --gap: var(--space-3);
   --pad: var(--space-4);
@@ -140,8 +140,8 @@
 
 .trace-bar {
   position: absolute;
-  top: 0;
-  bottom: 0;
+  top: calc(50% - 5px);
+  height: 10px;
   left: var(--l);
   width: var(--w);
   border-radius: 2px;
@@ -167,7 +167,6 @@
 
 .trace-span[data-depth="0"] .trace-bar {
   top: calc(50% - 1px);
-  bottom: auto;
   height: 2px;
   background: var(--border-strong);
 }
@@ -185,8 +184,7 @@
   padding-inline: var(--space-2);
   color: var(--background);
   white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  overflow: visible;
 }
 
 .trace-flag.is-animated {
@@ -275,7 +273,8 @@
     --pad: var(--space-3);
   }
 
-  .trace-detail {
+  .trace-detail,
+  .trace-flag-text {
     display: none;
   }
 }

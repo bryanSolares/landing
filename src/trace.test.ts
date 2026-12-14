@@ -16,6 +16,12 @@ describe("trace", () => {
     expect(slowestSpanId(authorizeTrace.spans)).toBe("authorize");
   });
 
+  it("breaks slowest ties with the first span", () => {
+    const a = { ...byId("validate"), id: "a", duration: 50 };
+    const b = { ...byId("risk"), id: "b", duration: 50 };
+    expect(slowestSpanId([a, b])).toBe("a");
+  });
+
   it("quantizes the clock", () => {
     expect(traceClock(0, 2400, 412)).toBe(0);
     expect(traceClock(1200, 2400, 412)).toBe(204);

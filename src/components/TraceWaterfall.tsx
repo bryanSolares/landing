@@ -30,7 +30,7 @@ export function TraceWaterfall({ t }: { t: Dictionary }) {
   }, [run, reduced, trace.total]);
 
   const replay = () => {
-    setClock(0);
+    setClock(reduced ? trace.total : 0);
     setRun((n) => n + 1);
   };
 
@@ -92,16 +92,16 @@ export function TraceWaterfall({ t }: { t: Dictionary }) {
                 data-kind={span.kind}
                 data-depth={span.depth}
                 data-slowest={isSlowest || undefined}
-                aria-label={`${span.name} — ${span.detail} — ${span.duration} ms`}
               >
+                <span className="sr-only">{`${span.name} — ${span.detail} — ${span.duration} ms`}</span>
                 <div className="trace-label" style={{ "--depth": span.depth } as CSSProperties} aria-hidden="true">
                   <span className="trace-name">{span.name}</span>
-                  <span className="label trace-detail">{span.detail}</span>
+                  {span.depth === 1 ? <span className="label trace-detail">{span.detail}</span> : null}
                 </div>
                 <div className="trace-track" style={style} aria-hidden="true">
                   <span className={animated ? "trace-bar is-animated" : "trace-bar"} />
                   {isSlowest ? (
-                    <span className={animated ? "label trace-flag is-animated" : "label trace-flag"}>◆ {t.trace.slowest}</span>
+                    <span className={animated ? "label trace-flag is-animated" : "label trace-flag"}>◆<span className="trace-flag-text"> {t.trace.slowest}</span></span>
                   ) : null}
                 </div>
                 <span className="trace-ms num" aria-hidden="true">
