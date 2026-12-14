@@ -2,9 +2,9 @@
 
 ### Senior Backend Engineer · AWS Solutions Architect · Payments & Fintech
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Cloudflare-D65331?style=flat-square)](https://bryan-solares-portfolio.solares-josue.workers.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-bryan--solares-17362F?style=flat-square)](https://www.linkedin.com/in/bryan-solares)
-[![GitHub](https://img.shields.io/badge/GitHub-bryanSolares-17362F?style=flat-square)](https://github.com/bryanSolares)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Cloudflare-FFD778?style=flat-square&labelColor=161922)](https://bryan-solares-portfolio.solares-josue.workers.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-bryan--solares-161922?style=flat-square)](https://www.linkedin.com/in/bryan-solares)
+[![GitHub](https://img.shields.io/badge/GitHub-bryanSolares-161922?style=flat-square)](https://github.com/bryanSolares)
 
 ![Bryan Solares - Calma bajo carga](./public/og.png)
 

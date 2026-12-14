@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>og</title>
+<style>
+@font-face{font-family:Inter;src:url("../../node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2") format("woff2");font-weight:100 900}
+@font-face{font-family:"Geist Mono";src:url("../../node_modules/@fontsource-variable/geist-mono/files/geist-mono-latin-wght-normal.woff2") format("woff2");font-weight:100 900}
+*{box-sizing:border-box;margin:0}
+body{width:1200px;height:630px;background:#161922;color:#f4f5f8;font-family:Inter,sans-serif;position:relative;overflow:hidden}
+.eyebrow{position:absolute;left:88px;top:88px;font-weight:600;font-size:26px;color:#9aa1b5;letter-spacing:.01em}
+h1{position:absolute;left:84px;top:190px;font-weight:700;font-size:108px;line-height:1.04;letter-spacing:-.035em}
+h1 span{display:block;color:#ffd778}
+.trace{position:absolute;left:772px;top:200px;width:340px;font-family:"Geist Mono",monospace;font-size:19px;color:#9aa1b5}
+.req{color:#f4f5f8;margin-bottom:30px;font-size:20px}
+.row{height:30px;margin-bottom:18px;position:relative;background:#1e2230;border-radius:4px}
+.bar{position:absolute;top:0;height:30px;border-radius:4px;background:#5b6378}
+.row .amber{background:#ffd778}
+.res{margin-top:34px;color:#f4f5f8;font-size:22px;font-weight:600}
+.res b{color:#ffd778;font-weight:600}
+</style></head><body>
+<div class="eyebrow">Bryan Solares · Senior Backend Engineer</div>
+<h1>Calma<span>bajo carga.</span></h1>
+<div class="trace">
+<div class="req">POST /payments/authorize</div>
+<div class="row"><div class="bar" style="left:0;width:50px"></div></div>
+<div class="row"><div class="bar" style="left:40px;width:90px"></div></div>
+<div class="row"><div class="bar amber" style="left:120px;width:175px"></div></div>
+<div class="row"><div class="bar" style="left:285px;width:55px"></div></div>
+<div class="res">412 ms · <b>APPROVED 00</b></div>
+</div>
+</body></html>
