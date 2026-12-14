@@ -1,8 +1,15 @@
 import { profile } from "../content";
 import type { Dictionary } from "../i18n/types";
+import { LocaleControl } from "./LocaleControl";
 import { ThemeControl } from "./ThemeControl";
 
-export function SiteHeader({ t }: { t: Dictionary }) {
+export function SiteHeader({
+  t,
+  onToggleLocale,
+}: {
+  t: Dictionary;
+  onToggleLocale: () => void;
+}) {
   return (
     <header className="site-header">
       <div className="container site-header-inner">
@@ -16,6 +23,7 @@ export function SiteHeader({ t }: { t: Dictionary }) {
           <a href="#experiencia">{t.nav.experience}</a>
         </nav>
         <div className="header-actions">
+          <LocaleControl t={t} onToggle={onToggleLocale} />
           <ThemeControl t={t} />
           <a
             className="button button-secondary"

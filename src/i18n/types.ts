@@ -32,7 +32,7 @@ export interface Dictionary {
   };
   language: { short: string; switchTo: string };
   hero: {
-    eyebrow: string;
+    eyebrow: string; // "Name · Role": Hero splits on " · "
     headline: string;
     headlineAccent: string;
     intro: string;
@@ -70,7 +70,7 @@ export interface Dictionary {
   };
   credentials: {
     heading: SectionHeading;
-    items: { year: string; name: string }[];
+    items: { year: string; name: string }[]; // year may be "2026 · STATUS": Credentials splits on " · "
   };
   contact: {
     index: string;
