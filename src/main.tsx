@@ -7,6 +7,7 @@ import "./styles/base.css";
 import "./styles/layout.css";
 import "./styles/sections.css";
 import "./styles/trace.css";
+import "./styles/bolt.css";
 import { App } from "./App";
 
 createRoot(document.getElementById("root")!).render(

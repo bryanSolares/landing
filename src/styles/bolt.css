@@ -1,0 +1,14 @@
+/* Bolt, the mascot. Ink is the theme's foreground; accents are tokens. */
+.bolt { color: var(--foreground); flex: none; overflow: visible; }
+.bolt-hello { display: inline-flex; align-items: center; gap: 8px; position: fixed; right: var(--space-5); bottom: var(--space-5); z-index: 50; padding: 6px 12px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--elevated); color: var(--foreground); font-size: 0.8125rem; }
+.bolt-sweep { stroke-dasharray: 120; stroke-dashoffset: 120; }
+.bolt.animate .bolt-sweep { animation: bolt-sweep 1.6s linear infinite; }
+.bolt.animate .bolt-wave { transform-box: fill-box; transform-origin: 10% 90%; animation: bolt-wave 1.4s ease-in-out infinite; }
+.bolt.animate .bolt-knob { transform-box: fill-box; transform-origin: 10% 90%; animation: bolt-turn 1.2s ease-in-out infinite alternate; }
+.bolt.animate .bolt-spark, .bolt.animate .bolt-tip { animation: bolt-blink 1s steps(2, end) infinite; }
+.bolt.animate .bolt-smoke { animation: bolt-blink 2s ease-in-out infinite; }
+@keyframes bolt-sweep { to { stroke-dashoffset: -120; } }
+@keyframes bolt-wave { 50% { transform: rotate(-14deg); } }
+@keyframes bolt-turn { to { transform: rotate(-30deg); } }
+@keyframes bolt-blink { 50% { opacity: 0.25; } }
+@media (prefers-reduced-motion: reduce) { .bolt * { animation: none !important; } }

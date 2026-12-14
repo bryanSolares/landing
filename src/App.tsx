@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { BoltHello } from "./components/bolt/BoltHello";
 import { Contact } from "./components/Contact";
 import { Credentials } from "./components/Credentials";
 import { Experience } from "./components/Experience";
@@ -44,6 +45,7 @@ export function App() {
         <Contact t={t} />
       </main>
       <SiteFooter t={t} />
+      <BoltHello t={t} />
     </>
   );
 }
