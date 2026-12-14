@@ -355,7 +355,7 @@ h3 {
   }
 }
 
-@media (max-width: 400px) {
+@media (max-width: 374px) {
   .header-cta {
     display: none;
   }
